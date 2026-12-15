@@ -1,0 +1,389 @@
+[
+  {
+    "id": 1,
+    "title": "Maîtriser Bootstrap 5 en partant de zéro — Guide complet 2025",
+    "category": "Bootstrap",
+    "icon": "🅱️",
+    "gradient": "linear-gradient(135deg, #e3f0fa, #b3d7f0)",
+    "excerpt": "Bootstrap 5 est la version la plus populaire du framework CSS. Dans ce guide, on explore le système de grille, les composants essentiels et les bonnes pratiques pour créer des sites responsives rapidement.",
+    "author": "Ahmed Mohamed",
+    "date": "20 mai 2025",
+    "readTime": "8 min de lecture",
+    "views": 1240,
+    "tags": [
+      "Bootstrap",
+      "Responsive",
+      "Grid",
+      "Débutant",
+      "Tutoriel"
+    ],
+    "featured": true,
+    "content": [
+      {
+        "type": "p",
+        "text": "Bootstrap est un framework CSS qui fournit des composants prêts à l'emploi (boutons, cartes, barres de navigation...) et un système de grille pour construire des pages adaptées à tous les écrans."
+      },
+      {
+        "type": "h",
+        "text": "1. Installer Bootstrap"
+      },
+      {
+        "type": "p",
+        "text": "Il suffit de lier le fichier CSS dans le `<head>` et le fichier JavaScript avant la fin du `<body>`, soit depuis un CDN, soit depuis des fichiers locaux."
+      },
+      {
+        "type": "h",
+        "text": "2. Le système de grille"
+      },
+      {
+        "type": "p",
+        "text": "La page est découpée en 12 colonnes. On place des `col` dans une `row`, elle-même dans un `container` :"
+      },
+      {
+        "type": "code",
+        "text": "<div class=\"container\">\n  <div class=\"row\">\n    <div class=\"col-md-8\">Contenu</div>\n    <div class=\"col-md-4\">Barre latérale</div>\n  </div>\n</div>"
+      },
+      {
+        "type": "h",
+        "text": "3. Les composants essentiels"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "**Navbar** : la barre de navigation responsive",
+          "**Card** : un bloc avec image, titre et texte",
+          "**Modal** : une fenêtre qui s'ouvre au clic (comme celle-ci !)",
+          "**Utilitaires** : `d-flex`, `gap-3`, `mb-4`, `text-center`..."
+        ]
+      },
+      {
+        "type": "h",
+        "text": "Conclusion"
+      },
+      {
+        "type": "p",
+        "text": "Avec la grille et quelques composants, on peut construire un site complet en très peu de temps. Le plus important est de pratiquer : essaie de recréer une page existante avec Bootstrap."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Les balises HTML5 sémantiques : pourquoi et comment les utiliser",
+    "category": "HTML & CSS",
+    "icon": "🌐",
+    "gradient": "linear-gradient(135deg, #e3f0fa, #b3d7f0)",
+    "excerpt": "Les balises sémantiques comme <header>, <main>, <footer> améliorent le SEO et l'accessibilité de vos pages. Voici un guide pratique.",
+    "author": "Ahmed Mohamed",
+    "date": "15 mai 2025",
+    "readTime": "5 min de lecture",
+    "views": 540,
+    "tags": [
+      "HTML5",
+      "Débutant",
+      "Tutoriel"
+    ],
+    "featured": false,
+    "content": [
+      {
+        "type": "p",
+        "text": "Une balise sémantique décrit le **rôle** de son contenu. Au lieu d'écrire des `<div>` partout, on utilise des balises qui expliquent la structure de la page aux navigateurs, aux moteurs de recherche et aux lecteurs d'écran."
+      },
+      {
+        "type": "h",
+        "text": "Les principales balises"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "`<header>` : l'en-tête de la page ou d'une section",
+          "`<nav>` : un bloc de liens de navigation",
+          "`<main>` : le contenu principal (un seul par page)",
+          "`<article>` : un contenu indépendant (article, carte...)",
+          "`<section>` : une partie thématique de la page",
+          "`<aside>` : un contenu secondaire (barre latérale)",
+          "`<footer>` : le pied de page"
+        ]
+      },
+      {
+        "type": "h",
+        "text": "Pourquoi c'est important ?"
+      },
+      {
+        "type": "p",
+        "text": "Le référencement (SEO) est meilleur, l'accessibilité aussi, et ton code est plus facile à lire et à maintenir."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "CSS Flexbox vs Grid : lequel choisir pour votre mise en page ?",
+    "category": "HTML & CSS",
+    "icon": "🎨",
+    "gradient": "linear-gradient(135deg, #e3faf4, #a8ecd8)",
+    "excerpt": "Flexbox et Grid sont deux outils puissants de CSS. Comprendre leurs différences vous permettra de choisir le bon outil selon la situation.",
+    "author": "Ahmed Mohamed",
+    "date": "10 mai 2025",
+    "readTime": "6 min de lecture",
+    "views": 980,
+    "tags": [
+      "CSS3",
+      "Flexbox",
+      "Grid",
+      "Responsive"
+    ],
+    "featured": false,
+    "content": [
+      {
+        "type": "p",
+        "text": "Flexbox et Grid servent tous les deux à organiser des éléments dans une page, mais ils ne travaillent pas de la même façon."
+      },
+      {
+        "type": "h",
+        "text": "Flexbox : une seule dimension"
+      },
+      {
+        "type": "p",
+        "text": "Flexbox aligne les éléments sur **une ligne ou une colonne**. Idéal pour une barre de navigation, des boutons alignés ou centrer un élément."
+      },
+      {
+        "type": "code",
+        "text": ".menu {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n}"
+      },
+      {
+        "type": "h",
+        "text": "Grid : deux dimensions"
+      },
+      {
+        "type": "p",
+        "text": "Grid gère les **lignes et les colonnes en même temps**. Idéal pour la mise en page complète d'une page ou une galerie."
+      },
+      {
+        "type": "code",
+        "text": ".galerie {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n  gap: 16px;\n}"
+      },
+      {
+        "type": "h",
+        "text": "Lequel choisir ?"
+      },
+      {
+        "type": "p",
+        "text": "Flexbox pour les composants (alignement dans une ligne), Grid pour la structure globale. Les deux se combinent très bien."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Introduction à JavaScript pour les débutants absolus",
+    "category": "JavaScript",
+    "icon": "⚡",
+    "gradient": "linear-gradient(135deg, #fff3e0, #ffe0b2)",
+    "excerpt": "JavaScript donne vie à vos pages web. Dans cet article, on commence par les bases : variables, conditions, boucles et fonctions.",
+    "author": "Ahmed Mohamed",
+    "date": "5 mai 2025",
+    "readTime": "7 min de lecture",
+    "views": 760,
+    "tags": [
+      "JavaScript",
+      "Débutant",
+      "Tutoriel"
+    ],
+    "featured": false,
+    "content": [
+      {
+        "type": "p",
+        "text": "JavaScript est le langage qui rend les pages web **interactives** : réagir à un clic, afficher ou cacher un élément, valider un formulaire..."
+      },
+      {
+        "type": "h",
+        "text": "Les bases"
+      },
+      {
+        "type": "code",
+        "text": "// Variables\nlet prenom = \"Ahmed\";\nconst annee = 2025;\n\n// Condition\nif (annee > 2020) {\n  console.log(\"Bonjour \" + prenom);\n}\n\n// Boucle\nfor (let i = 1; i <= 3; i++) {\n  console.log(i);\n}\n\n// Fonction\nfunction direBonjour(nom) {\n  return \"Bonjour \" + nom;\n}"
+      },
+      {
+        "type": "h",
+        "text": "Interagir avec la page"
+      },
+      {
+        "type": "p",
+        "text": "On sélectionne un élément avec `document.querySelector()`, puis on écoute un événement avec `addEventListener()`. C'est exactement ce que fait ce site quand tu cliques sur un article."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Les 5 extensions VS Code indispensables pour un développeur web",
+    "category": "Outils",
+    "icon": "🛠️",
+    "gradient": "linear-gradient(135deg, #f3e5f5, #e1bee7)",
+    "excerpt": "VS Code est l'éditeur le plus utilisé. Voici les extensions qui vont booster votre productivité : Prettier, Live Server, Emmet...",
+    "author": "Ahmed Mohamed",
+    "date": "1 mai 2025",
+    "readTime": "4 min de lecture",
+    "views": 870,
+    "tags": [
+      "VS Code",
+      "Git",
+      "Débutant"
+    ],
+    "featured": false,
+    "content": [
+      {
+        "type": "p",
+        "text": "VS Code est gratuit et très complet, mais ses extensions le rendent encore plus efficace. Voici cinq extensions utiles pour le développement web :"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "**Live Server** : recharge automatiquement la page dans le navigateur à chaque enregistrement.",
+          "**Prettier** : formate ton code automatiquement pour qu'il reste propre.",
+          "**Auto Rename Tag** : renomme la balise fermante quand tu modifies la balise ouvrante.",
+          "**GitLens** : affiche l'historique Git directement dans l'éditeur.",
+          "**Bootstrap Snippets** : propose des raccourcis pour insérer rapidement des composants Bootstrap."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Emmet est déjà intégré à VS Code : tape `div.container>div.row>div.col*3` puis `Tab` pour générer toute une structure."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Créer un site 100% responsive avec Bootstrap en 1 heure",
+    "category": "Bootstrap",
+    "icon": "📱",
+    "gradient": "linear-gradient(135deg, #e8f5e9, #c8e6c9)",
+    "excerpt": "Grâce au système de grille Bootstrap, créer des sites adaptés à tous les écrans est simple et rapide. Tutoriel pas à pas.",
+    "author": "Ahmed Mohamed",
+    "date": "25 avr. 2025",
+    "readTime": "9 min de lecture",
+    "views": 430,
+    "tags": [
+      "Bootstrap",
+      "Responsive",
+      "Tutoriel"
+    ],
+    "featured": false,
+    "content": [
+      {
+        "type": "p",
+        "text": "Un site responsive s'adapte automatiquement à la taille de l'écran : téléphone, tablette ou ordinateur. Avec Bootstrap, c'est presque automatique."
+      },
+      {
+        "type": "h",
+        "text": "Étape 1 : la balise viewport"
+      },
+      {
+        "type": "p",
+        "text": "Sans elle, le site ne s'adapte pas sur mobile. Ajoute-la dans le `<head>` :"
+      },
+      {
+        "type": "code",
+        "text": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">"
+      },
+      {
+        "type": "h",
+        "text": "Étape 2 : les points de rupture"
+      },
+      {
+        "type": "p",
+        "text": "Les classes `col-sm-`, `col-md-`, `col-lg-` indiquent à partir de quelle largeur d'écran la mise en page change. Par exemple, `col-12 col-md-6` donne une colonne pleine largeur sur mobile et deux colonnes sur ordinateur."
+      },
+      {
+        "type": "h",
+        "text": "Étape 3 : une navbar qui se replie"
+      },
+      {
+        "type": "p",
+        "text": "La classe `navbar-expand-lg` transforme automatiquement le menu en bouton « hamburger » sur petit écran."
+      },
+      {
+        "type": "p",
+        "text": "Teste ton site en réduisant la fenêtre du navigateur ou avec les outils de développement (F12)."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "10 erreurs HTML/CSS courantes et comment les éviter",
+    "category": "Conseils",
+    "icon": "💡",
+    "gradient": "linear-gradient(135deg, #fce4ec, #f8bbd0)",
+    "excerpt": "Même les développeurs expérimentés font des erreurs. Voici les 10 plus fréquentes et les solutions pour ne plus les reproduire.",
+    "author": "Ahmed Mohamed",
+    "date": "20 avr. 2025",
+    "readTime": "5 min de lecture",
+    "views": 390,
+    "tags": [
+      "HTML5",
+      "CSS3",
+      "Débutant"
+    ],
+    "featured": false,
+    "content": [
+      {
+        "type": "p",
+        "text": "Voici les erreurs que l'on rencontre le plus souvent, surtout au début :"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Oublier de fermer une balise.",
+          "Oublier la balise `<meta charset=\"UTF-8\">` (les accents s'affichent mal).",
+          "Utiliser des `<div>` partout au lieu de balises sémantiques.",
+          "Oublier l'attribut `alt` sur les images.",
+          "Mal écrire un chemin de fichier (CSS ou image introuvable).",
+          "Utiliser plusieurs fois le même `id` dans une page.",
+          "Écrire le CSS directement dans les balises (`style=\"\"`) au lieu d'un fichier séparé.",
+          "Oublier la balise viewport pour le responsive.",
+          "Ne pas tester sur mobile.",
+          "Ne pas indenter son code, ce qui le rend illisible."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "**Astuce :** utilise le validateur du W3C pour vérifier ton HTML et les outils de développement (F12) pour trouver les erreurs."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "5 sites gratuits pour apprendre le développement web",
+    "category": "Ressources",
+    "icon": "📚",
+    "gradient": "linear-gradient(135deg, #e0f7fa, #b2ebf2)",
+    "excerpt": "Pas besoin de payer pour apprendre. Voici cinq ressources gratuites et sérieuses pour progresser en HTML, CSS, JavaScript et plus encore.",
+    "author": "Ahmed Mohamed",
+    "date": "15 avr. 2025",
+    "readTime": "3 min de lecture",
+    "views": 310,
+    "tags": [
+      "Débutant",
+      "OFPPT",
+      "Tutoriel"
+    ],
+    "featured": false,
+    "content": [
+      {
+        "type": "p",
+        "text": "Voici cinq ressources gratuites pour compléter ta formation :"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "**MDN Web Docs** : la documentation de référence pour HTML, CSS et JavaScript.",
+          "**freeCodeCamp** : des parcours complets avec exercices pratiques.",
+          "**W3Schools** : des explications courtes avec des exemples à tester en ligne.",
+          "**Documentation Bootstrap** : tous les composants avec le code à copier.",
+          "**YouTube** : de nombreuses chaînes francophones et arabophones de tutoriels de qualité."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Le plus efficace reste de **pratiquer chaque jour**, même 30 minutes, et de construire de petits projets personnels."
+      }
+    ]
+  }
+]

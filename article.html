@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Article — TechBlog</title>
+  <!-- Bootstrap (local) -->
+  <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="bootstrap/icons/bootstrap-icons.css">
+  <!-- Notre CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <i class="bi bi-code-square me-2"></i>TechBlog
+    </a>
+    <button class="navbar-toggler border-secondary text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <i class="bi bi-list text-white fs-4"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto gap-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link active" href="index.html#articles">Articles</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html?tag=Tutoriel#articles">Tutoriels</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html?categorie=Ressources#articles">Ressources</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#apropos">À propos</a></li>
+        <li class="nav-item ms-2">
+          <a class="btn btn-accent btn-sm" href="index.html#newsletter">S'abonner</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== CONTENU DE L'ARTICLE (rempli par article.js) ===== -->
+<main class="py-5">
+  <div class="container article-wrap" id="article-box">
+    <div class="text-center p-5">
+      <div class="spinner-border text-primary" role="status"></div>
+      <p class="text-muted small mt-2 mb-0">Chargement de l'article...</p>
+    </div>
+  </div>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="py-5">
+  <div class="container">
+    <div class="row g-4 mb-4">
+      <div class="col-md-4">
+        <div class="footer-brand mb-2">
+          <i class="bi bi-code-square me-2"></i>TechBlog
+        </div>
+        <p class="small opacity-75">
+          Blog dédié au développement web. Tutoriels, conseils et ressources pour les
+          passionnés de code.
+        </p>
+        <div class="d-flex gap-2 mt-3">
+          <a href="https://github.com/" target="_blank" rel="noopener" class="social-icon"><i class="bi bi-github"></i></a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener" class="social-icon"><i class="bi bi-linkedin"></i></a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="social-icon"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+      <div class="col-md-2 offset-md-1">
+        <h6 class="text-white fw-semibold mb-3 small text-uppercase">Navigation</h6>
+        <ul class="list-unstyled">
+          <li class="mb-2"><a href="index.html">Accueil</a></li>
+          <li class="mb-2"><a href="index.html#articles">Articles</a></li>
+          <li class="mb-2"><a href="index.html?tag=Tutoriel#articles">Tutoriels</a></li>
+          <li class="mb-2"><a href="index.html?categorie=Ressources#articles">Ressources</a></li>
+        </ul>
+      </div>
+      <div class="col-md-2">
+        <h6 class="text-white fw-semibold mb-3 small text-uppercase">Catégories</h6>
+        <ul class="list-unstyled">
+          <li class="mb-2"><a href="index.html?categorie=HTML%20%26%20CSS#articles">HTML & CSS</a></li>
+          <li class="mb-2"><a href="index.html?categorie=JavaScript#articles">JavaScript</a></li>
+          <li class="mb-2"><a href="index.html?categorie=Bootstrap#articles">Bootstrap</a></li>
+          <li class="mb-2"><a href="index.html?categorie=Outils#articles">Outils</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <h6 class="text-white fw-semibold mb-3 small text-uppercase">Contact</h6>
+        <ul class="list-unstyled small">
+          <li class="mb-2"><i class="bi bi-envelope me-2 text-info"></i>ahmeddoc2002@gmail.com</li>
+          <li class="mb-2"><i class="bi bi-geo-alt me-2 text-info"></i>Salé, Maroc</li>
+          <li class="mb-2"><i class="bi bi-mortarboard me-2 text-info"></i>OFPPT Hay Salam</li>
+        </ul>
+      </div>
+    </div>
+    <hr class="border-secondary">
+    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <small class="opacity-50">© 2025 TechBlog — Tous droits réservés</small>
+      <small class="opacity-50">Réalisé dans le cadre du module Web Statique — OFPPT Hay Salam Salé</small>
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap JS (local) -->
+<script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+<!-- Notre JavaScript : fonctions communes, puis le code de la page article -->
+<script src="js/common.js"></script>
+<script src="js/article.js"></script>
+</body>
+</html>

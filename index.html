@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechBlog — Actualités Web & Dev</title>
+  <!-- Bootstrap (local) -->
+  <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="bootstrap/icons/bootstrap-icons.css">
+  <!-- Notre CSS (chargé après Bootstrap pour pouvoir le personnaliser) -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <i class="bi bi-code-square me-2"></i>TechBlog
+    </a>
+    <button class="navbar-toggler border-secondary text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <i class="bi bi-list text-white fs-4"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto gap-1">
+        <li class="nav-item"><a class="nav-link active" href="index.html#accueil">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#articles">Articles</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html?tag=Tutoriel#articles">Tutoriels</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html?categorie=Ressources#articles">Ressources</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#apropos">À propos</a></li>
+        <li class="nav-item ms-2">
+          <a class="btn btn-accent btn-sm" href="index.html#newsletter">S'abonner</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO  -->
+<section class="hero" id="accueil">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-7">
+        <p class="small text-info mb-2 fw-semibold text-uppercase letter-spacing-1">
+          <i class="bi bi-lightning-fill me-1"></i> Blog Développement Web
+        </p>
+        <h1>Apprendre le <span>développement</span> web, article par article.</h1>
+        <p class="mt-3 mb-4">
+          Tutoriels, conseils et actualités pour les développeurs débutants et
+          passionnés de technologie. De HTML à JavaScript, on t'accompagne.
+        </p>
+        <div class="d-flex gap-3 flex-wrap">
+          <a href="#articles" class="btn btn-accent">
+            <i class="bi bi-arrow-down-circle me-1"></i> Voir les articles
+          </a>
+          <a href="index.html?tag=D%C3%A9butant#articles" class="btn btn-outline-light btn-sm d-flex align-items-center">
+            <i class="bi bi-play-circle me-1"></i> Comment démarrer ?
+          </a>
+        </div>
+        <div class="d-flex gap-4 mt-4">
+          <div><strong class="text-white">24+</strong><br><small class="text-info">Articles</small></div>
+          <div><strong class="text-white">500+</strong><br><small class="text-info">Lecteurs</small></div>
+          <div><strong class="text-white">12+</strong><br><small class="text-info">Tutoriels</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CATÉGORIES -->
+<section class="categories">
+  <div class="container">
+    <div class="d-flex gap-2 overflow-auto pb-1">
+      <button class="cat-btn active" data-category="Tout">Tout</button>
+      <button class="cat-btn" data-category="HTML & CSS">HTML & CSS</button>
+      <button class="cat-btn" data-category="Bootstrap">Bootstrap</button>
+      <button class="cat-btn" data-category="JavaScript">JavaScript</button>
+      <button class="cat-btn" data-category="Outils">Outils</button>
+      <button class="cat-btn" data-category="Conseils">Conseils</button>
+      <button class="cat-btn" data-category="Ressources">Ressources</button>
+    </div>
+  </div>
+</section>
+
+<!-- CONTENU PRINCIPAL -->
+<section id="articles" class="py-5">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- COLONNE ARTICLES -->
+      <div class="col-lg-8">
+
+        <!-- Article mis en avant (rempli par script.js) -->
+        <div class="featured-card p-4 mb-4" id="featured"></div>
+
+        <!-- Grille d'articles (remplie par script.js à partir de data.js) -->
+        <div class="row g-3" id="articles-container"></div>
+
+        <!-- Nombre de résultats -->
+        <p class="text-muted small text-center mt-4 mb-0" id="results-info"></p>
+
+      </div>
+
+      <!-- SIDEBAR -->
+      <div class="col-lg-4">
+
+        <!-- Recherche -->
+        <div class="sidebar-card p-4 mb-4">
+          <h6 class="sidebar-title">Rechercher</h6>
+          <div class="input-group">
+            <input type="text" id="search-input" class="form-control form-control-sm" placeholder="Un mot-clé...">
+            <button id="search-btn" class="btn btn-sm" style="background:var(--primary);color:white">
+              <i class="bi bi-search"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Top articles -->
+        <div class="sidebar-card p-4 mb-4">
+          <h6 class="sidebar-title">Articles Populaires</h6>
+          <div id="popular-list"></div>
+        </div>
+
+        <!-- Tags -->
+        <div class="sidebar-card p-4 mb-4">
+          <h6 class="sidebar-title">Tags</h6>
+          <div class="tag-cloud" id="tag-cloud"></div>
+        </div>
+
+        <!-- À propos -->
+        <div class="sidebar-card p-4 text-center" id="apropos">
+          <h6 class="sidebar-title text-start">À propos</h6>
+          <div class="rounded-circle bg-primary d-flex align-items-center justify-content-center mx-auto mb-3"
+               style="width:64px;height:64px;font-size:1.5rem;font-weight:bold;color:white;background:var(--primary)!important">AH</div>
+          <h6 class="fw-bold mb-1">Ahmed Mohamed</h6>
+          <p class="text-muted small mb-3">
+            Étudiant en Développement Digital à l'OFPPT Hay Salam, Salé. Je partage mes apprentissages
+            pour aider la communauté.
+          </p>
+          <div class="d-flex justify-content-center gap-2">
+            <a href="https://github.com/" target="_blank" rel="noopener" class="social-icon"><i class="bi bi-github"></i></a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener" class="social-icon"><i class="bi bi-linkedin"></i></a>
+            <a href="https://x.com/" target="_blank" rel="noopener" class="social-icon"><i class="bi bi-twitter-x"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--NEWSLETTER-->
+<section class="newsletter-section" id="newsletter">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-2">Reste informé 📬</h2>
+    <p class="opacity-75 mb-4">Reçois les nouveaux articles directement dans ta boîte mail. Gratuit, sans spam.</p>
+    <div class="d-flex justify-content-center">
+      <div class="input-group" style="max-width:420px">
+        <input type="email" id="newsletter-email" class="form-control" placeholder="Ton adresse email">
+        <button id="newsletter-btn" class="btn btn-accent">S'abonner</button>
+      </div>
+    </div>
+    <p id="newsletter-msg" class="small mt-3"></p>
+    <p class="small opacity-50 mt-3">Déjà 500+ abonnés. Rejoins-nous !</p>
+  </div>
+</section>
+
+<!--FOOTER -->
+<footer class="py-5">
+  <div class="container">
+    <div class="row g-4 mb-4">
+      <div class="col-md-4">
+        <div class="footer-brand mb-2">
+          <i class="bi bi-code-square me-2"></i>TechBlog
+        </div>
+        <p class="small opacity-75">
+          Blog dédié au développement web. Tutoriels, conseils et ressources pour les
+          passionnés de code.
+        </p>
+        <div class="d-flex gap-2 mt-3">
+          <a href="https://github.com/" target="_blank" rel="noopener" class="social-icon"><i class="bi bi-github"></i></a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener" class="social-icon"><i class="bi bi-linkedin"></i></a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="social-icon"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+      <div class="col-md-2 offset-md-1">
+        <h6 class="text-white fw-semibold mb-3 small text-uppercase">Navigation</h6>
+        <ul class="list-unstyled">
+          <li class="mb-2"><a href="index.html#accueil">Accueil</a></li>
+          <li class="mb-2"><a href="index.html#articles">Articles</a></li>
+          <li class="mb-2"><a href="index.html?tag=Tutoriel#articles">Tutoriels</a></li>
+          <li class="mb-2"><a href="index.html?categorie=Ressources#articles">Ressources</a></li>
+        </ul>
+      </div>
+      <div class="col-md-2">
+        <h6 class="text-white fw-semibold mb-3 small text-uppercase">Catégories</h6>
+        <ul class="list-unstyled">
+          <li class="mb-2"><a href="index.html?categorie=HTML%20%26%20CSS#articles">HTML & CSS</a></li>
+          <li class="mb-2"><a href="index.html?categorie=JavaScript#articles">JavaScript</a></li>
+          <li class="mb-2"><a href="index.html?categorie=Bootstrap#articles">Bootstrap</a></li>
+          <li class="mb-2"><a href="index.html?categorie=Outils#articles">Outils</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <h6 class="text-white fw-semibold mb-3 small text-uppercase">Contact</h6>
+        <ul class="list-unstyled small">
+          <li class="mb-2"><i class="bi bi-envelope me-2 text-info"></i>ahmeddoc2002@gmail.com</li>
+          <li class="mb-2"><i class="bi bi-geo-alt me-2 text-info"></i>Salé, Maroc</li>
+          <li class="mb-2"><i class="bi bi-mortarboard me-2 text-info"></i>OFPPT Hay Salam</li>
+        </ul>
+      </div>
+    </div>
+    <hr class="border-secondary">
+    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <small class="opacity-50">© 2025 TechBlog — Tous droits réservés</small>
+      <small class="opacity-50">Réalisé dans le cadre du module Web Statique — OFPPT Hay Salam Salé</small>
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap JS (local) -->
+<script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+<!-- Notre JavaScript : fonctions communes, puis le code de la page d'accueil -->
+<script src="js/common.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>
